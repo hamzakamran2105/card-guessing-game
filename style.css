@@ -1,0 +1,49 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: #f0f0f0;
+    margin-top: 30px;
+}
+
+#gameHeader h2 {
+    margin-bottom: 5px;
+}
+
+#gameHeader p {
+    margin: 2px;
+}
+
+#gameBoard {
+    margin: 20px auto;
+}
+
+.card {
+    width: 80px;
+    height: 80px;
+    margin: 5px;
+    background-color: #333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 40px;
+    color: #fff;
+    cursor: pointer;
+    border-radius: 8px;
+    user-select: none;
+}
+
+.card.flipped {
+    background-color: #fff;
+    color: #333;
+}
+
+.card.matched {
+    background-color: #a0d995;
+    color: #333;
+    cursor: default;
+}
+
+#winMessage h2 {
+    color: green;
+    margin-top: 20px;
+}
